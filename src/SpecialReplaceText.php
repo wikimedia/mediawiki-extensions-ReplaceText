@@ -758,7 +758,7 @@ class SpecialReplaceText extends SpecialPage {
 
 			foreach ( $titles_for_edit as $title_and_context ) {
 				/**
-				 * @var $title Title
+				 * @var Title $title
 				 */
 				[ $title, $context, $role ] = $title_and_context;
 				$checkbox = new OOUI\CheckboxInputWidget( [
